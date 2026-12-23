@@ -44,3 +44,20 @@ Screenshots will be added here to demonstrate the application's interface and fu
 ## Project Purpose
 
 This project demonstrates my practical knowledge of web application development, database management, interface design and software engineering.
+
+## Project Screenshots
+
+### 1. Administrator Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+### 2. QR Attendance Interface
+![QR Attendance](qr-attendance.png)
+
+### 3. Worker Management
+![Worker Management](worker-management.png)
+
+### 4. Roster Management
+![Roster Editor](roster-editor.png)
+
+### 5. Mobile Responsive Interface
+![Mobile Interface](mobile-interface.jpg)
