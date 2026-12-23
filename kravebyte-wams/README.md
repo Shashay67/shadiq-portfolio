@@ -39,14 +39,6 @@ The system aims to simplify attendance recording, worker management and roster a
 
 ## Project Screenshots
 
-Screenshots will be added here to demonstrate the application's interface and functionality.
-
-## Project Purpose
-
-This project demonstrates my practical knowledge of web application development, database management, interface design and software engineering.
-
-## Project Screenshots
-
 ### 1. Administrator Dashboard
 ![Admin Dashboard](admin-dashboard.png)
 
@@ -61,3 +53,7 @@ This project demonstrates my practical knowledge of web application development,
 
 ### 5. Mobile Responsive Interface
 ![Mobile Interface](mobile-interface.jpg)
+
+## Project Purpose
+
+This project demonstrates my practical knowledge of web application development, database management, interface design and software engineering.
